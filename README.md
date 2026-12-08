@@ -1,0 +1,1 @@
+# my-kansai-trip
