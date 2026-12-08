@@ -1,0 +1,1133 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#FFFCF6">
+<title>關西旅行繪本｜2026 秋</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Huninn&display=swap" rel="stylesheet">
+<style>
+:root{--paper:#FFFCF6;--ink:#3E3A39;--pink:#F2A497;--sun:#F6D27A;--blue:#A8D3E6;--green:#B9DAA5;--muted:#605754;--line:3px solid var(--ink);--radius:26px}
+*{box-sizing:border-box}
+html{scroll-padding-top:118px}
+body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 'Huninn','PingFang TC','Microsoft JhengHei',sans-serif}
+button,input{font:inherit;color:inherit}
+a{color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px dashed var(--ink);outline-offset:4px}
+[hidden]{display:none!important}
+svg{display:block}
+.sprite{position:absolute;width:0;height:0;overflow:hidden}
+.icon{width:25px;height:25px;flex:none}
+.wrap{width:min(calc(100% - 34px),1120px);margin-inline:auto}
+.top{position:fixed;inset:0 0 auto;z-index:5;background:var(--paper);border-bottom:var(--line)}
+.top-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:4px 16px;padding:8px 0 5px}
+.brand{display:flex;align-items:center;gap:9px;font-weight:bold;text-decoration:none}
+.brand .icon{width:30px;height:30px}
+.brand{min-width:0;max-width:50%}.brand-text{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+h1,.event,.hotel,.task{overflow-wrap:anywhere}
+.nav{display:flex;justify-content:space-between;gap:4px;order:3;width:100%}
+.nav a{font-size:14px;text-decoration:none;white-space:nowrap;border-radius:9px;padding:6px 7px}
+.nav a:hover,.nav a:focus-visible{background:#faedcb}
+.motion{border:2px solid var(--ink);border-radius:99px;background:#f7f1e6;padding:5px 9px;font-size:13px;white-space:nowrap}
+.top-actions{display:flex;align-items:center;gap:6px}
+.edit-button{background:var(--sun)}
+.edit-dialog{width:min(calc(100% - 24px),790px);max-height:min(90dvh,900px);padding:0;color:var(--ink);background:var(--paper)}
+.edit-dialog::backdrop{background:#3e3a397d}
+.edit-dialog form{display:flex;flex-direction:column;max-height:inherit}
+.edit-header,.edit-footer{padding:12px 15px;background:#f8efde}
+.edit-header{border-bottom:var(--line)}
+.edit-header p,.edit-footer p{font-size:.83rem;color:var(--muted)}
+.edit-footer{border-top:var(--line)}
+.edit-actions,.edit-section,.row-actions{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.edit-actions{margin-top:5px}
+.editor-body{overflow:auto;padding:13px 15px 18px;overscroll-behavior:contain}
+.edit-section{margin-bottom:13px}
+.edit-section select{width:auto;flex:1}
+.edit-dialog button{min-height:37px;border:2px solid var(--ink);border-radius:10px;background:var(--paper);padding:3px 10px}
+.edit-dialog button:disabled{opacity:.45;cursor:default}
+.edit-dialog .save{background:var(--green)}
+.edit-dialog .download{background:var(--blue)}
+.edit-dialog .add{background:var(--sun);margin-block:9px 3px}
+.edit-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.edit-field{display:grid;gap:3px;min-width:0;font-size:.89rem}
+.edit-field.wide{grid-column:1/-1}
+.edit-field input:not([type=checkbox]),.edit-field textarea,.edit-dialog select{width:100%;min-width:0;background:#fffefa;border:2px solid var(--ink);border-radius:9px;padding:6px 8px;min-height:38px}
+.edit-field textarea{resize:vertical;min-height:65px}
+.edit-field.toggle{display:flex;align-items:center;align-self:end;min-height:38px}
+.edit-field.toggle input{accent-color:var(--ink);width:17px;height:17px}
+.edit-card{margin:9px 0;border:2px solid var(--ink);border-radius:15px;background:#fffefa;padding:10px}
+.edit-card summary{cursor:pointer;font-weight:bold}
+.edit-card[open] summary{margin-bottom:9px}
+.edit-card .edit-card{background:#f8f2e9}
+.row-actions{margin-top:9px}
+#edit-status{color:var(--muted);font-size:.86rem;margin-top:8px}
+@media(max-width:390px){.brand{font-size:13px;gap:4px}.brand .icon{width:22px;height:22px}.top-actions .motion{font-size:12px;padding:4px 6px}.top-inner{column-gap:4px}}
+.motion[aria-pressed=true]{background:var(--green)}
+main{padding-top:116px}
+.frame{border:var(--line);border-radius:var(--radius)}
+.hero{position:relative;display:grid;overflow:hidden;background:#f8efde;box-shadow:0 5px 0 var(--ink)}
+.hero-copy{padding:24px 21px 0;z-index:1}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;border:2px solid var(--ink);border-radius:99px;background:var(--sun);padding:3px 12px;margin:0;font-size:.86rem;letter-spacing:.08em}
+.eyebrow::before{content:'';width:7px;height:7px;background:var(--ink);border-radius:50%}
+h1,h2,h3,p{margin:0}
+h1{font-size:clamp(2.25rem,8vw,4.55rem);font-weight:bold;line-height:1.13;margin:14px 0 9px;letter-spacing:.01em}
+.subtitle{font-size:1.02rem;color:var(--muted)}
+.date-line{display:flex;align-items:center;gap:8px;margin-top:15px;font-size:.91rem}
+.date-line .icon{width:20px;height:20px}
+.countdown{display:inline-flex;gap:8px;align-items:center;background:var(--paper);border:2px solid var(--ink);border-radius:12px;padding:6px 10px;margin-top:12px;font-size:.83rem}
+.countdown strong{font-size:1rem}
+.countdown .dot{background:var(--pink);width:9px;height:9px;border:1.5px solid var(--ink);border-radius:50%}
+.hero-art{width:100%;height:auto;align-self:end;overflow:visible}
+.hero-photo{width:calc(100% - 30px);height:auto;max-height:360px;object-fit:contain;align-self:center;justify-self:center;margin:15px;border:2px solid var(--ink);border-radius:17px;background:var(--paper)}
+.cover-editor{min-width:0;margin:0 0 13px;padding:9px 10px 11px;border:2px solid var(--ink);border-radius:14px;background:#fffefa}
+.cover-editor legend{padding:0 5px;font-weight:bold}
+.cover-choice{display:flex;align-items:center;gap:7px;min-height:32px;cursor:pointer}
+.cover-choice input{accent-color:var(--ink);width:17px;height:17px}
+.cover-upload{display:grid;gap:8px;margin-top:8px}
+.cover-upload .edit-field input[type=file]{padding:5px;font-size:.84rem}
+.cover-upload p{font-size:.83rem;color:var(--muted)}
+.cover-preview{display:block;width:100%;height:auto;max-height:180px;object-fit:contain;border:1px solid var(--ink);border-radius:10px;background:var(--paper)}
+.cover-upload button{justify-self:start}
+.float{animation:float 5s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+.float.slow{animation-duration:7s;animation-delay:-2s}
+@keyframes float{50%{transform:translateY(-6px) rotate(-2deg)}}
+@keyframes bounce{0%{transform:translateY(7px);opacity:.45}65%{transform:translateY(-3px)}100%{transform:translateY(0);opacity:1}}
+[data-motion=reduce] *,[data-motion=reduce] *::before,[data-motion=reduce] *::after{animation:none!important;transition:none!important}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+section+section{margin-top:39px}
+.section-head{display:flex;align-items:center;gap:11px;margin-bottom:15px}
+.section-head .tile{display:grid;place-items:center;width:43px;height:43px;border:2px solid var(--ink);border-radius:13px}
+.section-head h2{font-size:clamp(1.55rem,4vw,2rem);line-height:1.1}
+.section-head p{color:var(--muted);font-size:.85rem;margin-top:4px}
+.yellow{background:var(--sun)}.blue{background:var(--blue)}.pink{background:var(--pink)}.green{background:var(--green)}
+.flight-grid,.lodging-grid,.check-grid{display:grid;gap:14px}
+.ticket,.hotel,.check{overflow:hidden;background:#fffefa}
+.ticket-head{display:flex;align-items:center;justify-content:space-between;gap:4px;padding:8px 13px;border-bottom:var(--line);font-size:.85rem;font-weight:bold}
+.ticket-body{padding:12px 14px;display:grid;grid-template-columns:minmax(0,1fr) 52px minmax(0,1fr);gap:4px;align-items:center}
+.ticket-body div:last-child{text-align:right}
+.ticket-body strong{display:block;font-size:1.55rem;line-height:1.15}
+.ticket-body b{letter-spacing:.063em}
+.ticket-body small{display:block;font-size:.72rem;color:var(--muted)}
+.airpath{width:100%;height:31px}
+.meet{display:flex;gap:9px;align-items:flex-start;margin-top:13px;padding:9px 13px;background:#fff1c9;border:2px solid var(--ink);border-radius:13px;font-size:.89rem}
+.meet .icon{width:21px;height:21px;margin-top:2px}
+.tablist{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:13px}
+.day-tab{display:flex;flex-direction:column;justify-content:center;align-items:center;min-height:56px;border:2px solid var(--ink);border-radius:13px;background:#fffefa;font-size:.82rem;padding:3px 4px;line-height:1.35}
+.day-tab b{font-size:1.03rem}
+.day-tab[aria-selected=true]{background:var(--sun);box-shadow:0 3px 0 var(--ink)}
+.day-tab:hover{background:#f8e8bf}
+.day-panel{background:#fffefa;overflow:hidden}
+.day-panel.pop{animation:bounce 320ms ease-out}
+.day-banner{padding:14px 16px;background:#e6efda;border-bottom:var(--line);display:flex;justify-content:space-between;align-items:center;gap:12px}
+.day-banner h3{font-size:1.41rem;line-height:1.2;margin-top:3px}
+.day-banner p{font-size:.81rem;color:var(--muted)}
+.day-banner .icon{width:45px;height:45px}
+.day-content{padding:15px 15px 17px;display:grid;gap:15px}
+.timeline{padding:0 0 0 18px;margin:0 0 0 7px;border-left:2px dashed #a5978e;list-style:none}
+.event{position:relative;padding:0 0 15px 2px}
+.event:last-child{padding-bottom:0}
+.event::before{content:'';position:absolute;left:-25px;top:5px;border:2px solid var(--ink);border-radius:50%;height:8px;width:8px;background:var(--paper)}
+.event:has(.must)::before{background:var(--pink)}
+.event h4{display:inline;margin:0;font-size:1rem}
+.event p{font-size:.88rem;color:var(--muted);margin-top:3px}
+.tag{display:inline-block;font-size:.72rem;line-height:1.35;padding:2px 6px;margin:0 4px 4px 0;border:1px solid var(--ink);border-radius:99px;vertical-align:middle}
+.time{background:#f3eee4;font-variant-numeric:tabular-nums}
+.must{background:var(--pink);font-weight:bold;margin:0 0 0 5px}
+.plane{background:var(--blue)}.bus{background:var(--sun)}.walk{background:var(--green)}.boat{background:#c0e1e8}.cable{background:#f9ddd5}.free{background:#eee2f5}
+.daily-side{border:2px solid var(--ink);border-radius:16px;padding:12px;background:#f8f2e9;align-self:start;font-size:.87rem}
+.daily-side p+p{margin-top:5px}
+.daily-side hr{border:0;border-top:1px dashed #958780;margin:9px 0}
+.note{border-left:3px solid var(--sun);padding-left:8px;margin-top:9px;color:var(--muted)}
+.hotel{padding:15px 15px 12px}
+.hotel p{font-size:.84rem;margin-bottom:6px;color:var(--muted)}
+.hotel h3{font-size:1.09rem;line-height:1.35}
+.hotel .english{margin:3px 0 8px}
+.hotel a{display:inline-block;text-underline-offset:3px}
+.hotel .tag{margin-bottom:7px}
+.check{padding:14px 15px}
+.check-head{display:flex;align-items:center;justify-content:space-between;gap:7px;margin-bottom:7px}
+.check h3{font-size:1.16rem}
+.check output{font-size:.81rem;white-space:nowrap}
+progress{appearance:none;display:block;width:100%;height:10px;border:1px solid var(--ink);border-radius:99px;overflow:hidden;background:#f5eee1;margin-bottom:5px}
+progress::-webkit-progress-bar{background:#f5eee1}
+progress::-webkit-progress-value{background:var(--fill,var(--green))}
+progress::-moz-progress-bar{background:var(--fill,var(--green))}
+.task{display:flex;align-items:flex-start;gap:9px;cursor:pointer;border-bottom:1px dashed #d8cec0;padding:9px 0;font-size:.92rem}
+.task:last-child{border-bottom:0}
+.task input{accent-color:var(--ink);width:18px;height:18px;flex:none;margin:3px 0 0}
+.task input:checked+span{text-decoration:line-through;color:var(--muted)}
+.check-note,.storage-note{margin-top:10px;font-size:.82rem;color:var(--muted)}
+footer{border-top:var(--line);margin-top:38px;padding:17px 0 20px;color:var(--muted);font-size:.82rem}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;align-items:start}
+footer a{white-space:nowrap;text-underline-offset:3px}
+@media(min-width:650px){
+ .wrap{width:min(calc(100% - 58px),1120px)}
+ html{scroll-padding-top:85px}
+ .top-inner{flex-wrap:nowrap;padding:10px 0;min-height:62px}
+ .nav{order:0;justify-content:center;width:auto}
+ .nav a{font-size:15px;padding:7px 8px}
+ main{padding-top:87px}
+ .hero{grid-template-columns: .9fr 1.1fr;min-height:300px}
+ .hero-copy{padding:30px 0 30px 27px;align-self:center}
+ h1{font-size:clamp(2.3rem,5.9vw,4.55rem)}
+ .flight-grid,.lodging-grid,.check-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .tablist{grid-template-columns:repeat(6,minmax(0,1fr))}
+ .day-content{grid-template-columns:minmax(0,1fr) minmax(0,.52fr);gap:22px;padding:20px}
+ .day-banner{padding-inline:20px}
+ .ticket-head{padding-inline:17px}
+ .ticket-body{padding:14px 18px}
+}
+@media(min-width:650px) and (max-width:779px){
+ .top-inner{flex-wrap:wrap;padding:8px 0 5px}
+ .nav{order:3;width:100%;justify-content:space-around}
+ html{scroll-padding-top:118px}
+ main{padding-top:116px}
+}
+@media(min-width:1000px){
+ .hero-copy{padding-left:39px}
+ .hero{min-height:350px}
+ .ticket-body strong{font-size:1.85rem}
+ .lodging-grid{grid-template-columns:repeat(4,minmax(0,1fr))}
+ section+section{margin-top:45px}
+}
+</style>
+</head>
+<body>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+<defs>
+ <g id="daruma" stroke="#3E3A39" stroke-width="3" stroke-linejoin="round" stroke-linecap="round">
+  <path fill="#F2A497" d="M6 38C6 19 17 5 34 5s30 14 30 33c0 11-9 21-30 21S6 49 6 38Z"/>
+  <path fill="#FFFCF6" d="M15 31c0-8 7-12 13-12l6 3 6-3c6 0 14 4 14 12 0 7-6 11-20 11S15 38 15 31Z"/>
+  <path fill="none" d="m21 28 6-2m14 0 6 2m-16 8h6m-18 9 4 3m26-3-4 3M34 46v6"/>
+  <circle cx="26" cy="31" r="1.5" fill="#3E3A39" stroke="none"/><circle cx="42" cy="31" r="1.5" fill="#3E3A39" stroke="none"/>
+ </g>
+ <symbol id="i-brand" viewBox="0 0 70 64"><use href="#daruma"/></symbol>
+ <symbol id="i-air" viewBox="0 0 32 32"><path d="M29 6c1-3-2-4-4-2l-7 7-10-3-3 3 8 5-5 5-4-1-2 2 5 3 3 5 2-2-1-4 5-5 5 8 3-3-3-10Z" fill="#FFFCF6" stroke="#3E3A39" stroke-width="2" stroke-linejoin="round"/></symbol>
+ <symbol id="i-cal" viewBox="0 0 32 32"><g fill="none" stroke="#3E3A39" stroke-width="2" stroke-linecap="round"><rect x="4" y="7" width="24" height="21" rx="4" fill="#FFFCF6"/><path d="M4 13h24M10 4v6m12-6v6m-12 8h2m5 0h2m-9 5h2m5 0h2"/></g></symbol>
+ <symbol id="i-bed" viewBox="0 0 32 32"><g fill="none" stroke="#3E3A39" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 25V9m24 16v-7a3 3 0 0 0-3-3H4m0 7h24" fill="#FFFCF6"/><rect x="7" y="11" width="7" height="4" rx="2" fill="#FFFCF6"/></g></symbol>
+ <symbol id="i-bag" viewBox="0 0 32 32"><g fill="none" stroke="#3E3A39" stroke-width="2" stroke-linecap="round"><path d="M12 8V5h8v3"/><rect x="6" y="8" width="20" height="19" rx="4" fill="#FFFCF6"/><path d="M12 12v11m8-11v11M10 28v1m12-1v1"/></g></symbol>
+ <symbol id="i-clock" viewBox="0 0 32 32"><g fill="#FFFCF6" stroke="#3E3A39" stroke-width="2" stroke-linecap="round"><circle cx="16" cy="16" r="12"/><path d="M16 9v8l5 3" fill="none"/></g></symbol>
+ <symbol id="i-boat" viewBox="0 0 32 32"><g stroke="#3E3A39" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h24l-5 7H10Z" fill="#A8D3E6"/><path d="M17 5v15m0-14L8 17h9m0-8 7 8h-7" fill="#FFFCF6"/></g></symbol>
+ <symbol id="i-hill" viewBox="0 0 32 32"><g stroke="#3E3A39" stroke-width="2" stroke-linejoin="round"><path d="M2 25 13 8l7 10 4-5 6 12Z" fill="#B9DAA5"/><path d="m10 13 3-5 4 6-4-1Z" fill="#FFFCF6"/></g></symbol>
+</defs>
+</svg>
+<header class="top">
+ <div class="wrap top-inner">
+  <a class="brand" href="#home"><svg class="icon" aria-hidden="true"><use href="#i-brand"/></svg><span class="brand-text">關西旅行繪本</span></a>
+  <nav class="nav" aria-label="主要選單"><a href="#flights">航班</a><a href="#itinerary">每日行程</a><a href="#hotels">住宿</a><a href="#lists">旅行清單</a></nav>
+  <div class="top-actions"><button class="motion" id="motion" type="button" aria-pressed="false">減少動態</button><button class="motion edit-button" id="edit-open" type="button">編輯行程</button></div>
+ </div>
+</header>
+<main class="wrap">
+ <section class="hero frame" id="home" aria-labelledby="title">
+  <div class="hero-copy">
+   <p class="eyebrow">日本關西・秋日六日遊</p>
+   <h1 id="title">關西旅行繪本</h1>
+   <p class="subtitle">從宇治茶鄉，走到大阪的達摩小徑。</p>
+   <p class="date-line"><svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg><span class="date-text">2026.10.30（五）— 11.04（三）</span></p>
+   <div class="countdown"><span class="dot" aria-hidden="true"></span><span>出發倒數</span><strong id="countdown">旅程已結束</strong></div>
+  </div>
+  <svg class="hero-art" viewBox="0 0 568 322" role="img" aria-labelledby="art-title" xmlns="http://www.w3.org/2000/svg">
+   <title id="art-title">伊根灣舟屋、天橋立的纜車、勝尾寺的達摩與秋葉</title>
+   <g stroke="#3E3A39" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="396" cy="94" r="46" fill="#F6D27A"/>
+    <path class="float slow" fill="#FFFCF6" d="M193 58h72c0-9-9-14-18-11-3-13-27-18-34-2-11-4-20 4-20 13Z"/>
+    <path class="float" fill="#FFFCF6" d="M449 70h75c0-10-9-14-18-12-6-16-26-16-34-3-12-4-23 4-23 15Z"/>
+    <path fill="#B9DAA5" d="M11 231c39-18 71-70 116-83 25-8 43 1 65-10 36-19 72-40 100-34 41 10 50 50 91 58 37 7 65-18 94-13 34 5 61 29 91 31v142H0v-80Z"/>
+    <path fill="#DCE8B6" d="M1 241c75-39 162-80 235-64 52 11 75 20 126 4 74-24 141 1 206 31v110H0Z"/>
+    <path fill="#A8D3E6" d="M0 260c44-8 83-24 141-28 94-6 130 20 229-1 105-22 144-18 198-6v97H0Z"/>
+    <path fill="#B9DAA5" d="M188 270c43-3 92-25 147-27 34-1 55 3 83-5-20 16-70 18-104 23-47 7-76 17-126 9Z"/>
+    <path fill="none" d="M22 282h43m-32 18h43m146-13h35m15 16h51m58-13h26m72-48h51m-104 22h65"/>
+    <path fill="none" d="m21 134 248-92"/>
+    <g class="float">
+     <path d="M87 110v18" fill="none"/>
+     <rect x="66" y="127" width="43" height="31" rx="9" fill="#F2A497"/>
+     <rect x="72" y="133" width="31" height="12" rx="3" fill="#FFFCF6"/>
+     <path d="M87 133v12m2 4v4" fill="none"/>
+    </g>
+    <g transform="translate(105 183)">
+     <path fill="#F8E6C3" d="M6 19h55v40H6Z"/><path fill="#AA7D6D" d="M0 20 33 0l35 20Z"/>
+     <path fill="#FFFCF6" d="M13 26h14v11H13Zm25 0h15v11H38Z"/><path fill="#75615B" d="M19 59V42h28v17"/>
+     <path fill="#F8E6C3" d="M62 27h50v32H62Z"/><path fill="#AA7D6D" d="M57 28 86 9l31 19Z"/>
+     <path fill="#FFFCF6" d="M69 34h12v8H69Zm23 0h12v8H92Z"/><path fill="#75615B" d="M76 59V46h23v13"/>
+    </g>
+    <g class="float slow">
+     <path fill="#FFFCF6" d="M89 278h66l-11 12h-40Z"/>
+     <path fill="#F2A497" d="M106 278v-12h29l8 12Z"/>
+     <path fill="none" d="M114 267v9m12-9v9"/>
+    </g>
+    <path fill="#F8E6C3" d="M340 322c34-39 77-48 117-44 42 4 82-13 111-12v56Z"/>
+    <g transform="translate(430 222) scale(1.15)"><use href="#daruma"/></g>
+    <g transform="translate(502 256) scale(.8)"><use href="#daruma"/></g>
+    <g transform="translate(392 266) scale(.64)"><use href="#daruma"/></g>
+    <path fill="#F2A497" d="m532 114-2-13 9 7 7-13 3 14 12-2-7 9 6 5-15 3-5 8-3-9-12-3Z"/>
+    <path fill="#F6D27A" d="m318 147-3-10 8 4 4-10 4 10 9-2-5 8 4 3-11 3-3 6-2-7-9-1Z"/>
+    <path fill="none" d="M366 121q7-7 14 0 7-7 14 0m-35 16q5-6 11 0 6-6 11 0"/>
+   </g>
+  </svg>
+  <img class="hero-photo" alt="" decoding="async" hidden>
+ </section>
+ <section id="flights" aria-labelledby="flight-title">
+  <div class="section-head"><span class="tile blue"><svg class="icon" aria-hidden="true"><use href="#i-air"/></svg></span><div><h2 id="flight-title">航班資訊</h2><p id="flight-intro">長榮航空・起降皆為當地時間</p></div></div>
+  <div class="flight-grid">
+   <article class="ticket frame">
+    <div class="ticket-head blue"><span>去程・10/30（五）</span><span>BR 178</span></div>
+    <div class="ticket-body">
+     <div><strong>06:30</strong><b>TPE</b><small>桃園國際機場</small></div>
+     <svg class="airpath" viewBox="0 0 60 32" aria-hidden="true"><path d="M0 16h60" fill="none" stroke="#3E3A39" stroke-width="2" stroke-dasharray="3 4"/><use href="#i-air" x="18" y="4" width="24" height="24"/></svg>
+     <div><strong>09:55</strong><b>KIX</b><small>大阪關西機場</small></div>
+    </div>
+   </article>
+   <article class="ticket frame">
+    <div class="ticket-head pink"><span>回程・11/04（三）</span><span>BR 177</span></div>
+    <div class="ticket-body">
+     <div><strong>10:55</strong><b>KIX</b><small>大阪關西機場</small></div>
+     <svg class="airpath" viewBox="0 0 60 32" aria-hidden="true"><path d="M0 16h60" fill="none" stroke="#3E3A39" stroke-width="2" stroke-dasharray="3 4"/><use href="#i-air" x="18" y="4" width="24" height="24"/></svg>
+     <div><strong>13:10</strong><b>TPE</b><small>桃園國際機場</small></div>
+    </div>
+   </article>
+  </div>
+  <p class="meet"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg><span><b>10/30（五）04:00 前集合</b>　桃園國際機場第二航站・長榮航空團體櫃檯前</span></p>
+ </section>
+ <section id="itinerary" aria-labelledby="itinerary-title">
+  <div class="section-head"><span class="tile yellow"><svg class="icon" aria-hidden="true"><use href="#i-cal"/></svg></span><div><h2 id="itinerary-title">每日行程</h2><p>依行前資料排序，景點時間以當日安排為準。</p></div></div>
+  <div class="tablist" role="tablist" aria-label="選擇旅遊日期"></div>
+  <div id="day-panels"></div>
+ </section>
+ <section id="hotels" aria-labelledby="hotels-title">
+  <div class="section-head"><span class="tile pink"><svg class="icon" aria-hidden="true"><use href="#i-bed"/></svg></span><div><h2 id="hotels-title">住宿資訊</h2><p id="hotel-intro">四間飯店・共五晚</p></div></div>
+  <div class="lodging-grid" id="lodging-grid"></div>
+  <p class="check-note" id="hotel-note">依說明會資料，如遇大阪市區滿房，可能改住其他地區同級飯店。</p>
+ </section>
+ <section id="lists" aria-labelledby="lists-title">
+  <div class="section-head"><span class="tile green"><svg class="icon" aria-hidden="true"><use href="#i-bag"/></svg></span><div><h2 id="lists-title">旅行清單</h2><p id="storage-copy">勾選進度會儲存在目前的瀏覽器。</p></div></div>
+  <div class="check-grid" id="check-grid"></div>
+  <p class="check-note" id="luggage-note">行前資料所列行李額度為每人來回各 1 件 23 公斤托運行李及 1 件 7 公斤以下手提行李。</p>
+  <p class="storage-note" id="storage-note" role="status" hidden>目前的瀏覽器環境無法儲存設定與勾選進度。</p>
+ </section>
+</main>
+<footer><div class="wrap"><p>行程依旅行社行前說明會資料整理。</p><a href="#home">回到首頁 ↑</a></div></footer>
+<dialog class="edit-dialog frame" id="editor" aria-labelledby="edit-title">
+ <form id="edit-form">
+  <header class="edit-header"><h2 id="edit-title">編輯旅行繪本</h2><p>修改後可以儲存在目前的瀏覽器，也可以下載含有新行程的 HTML。</p></header>
+  <div class="editor-body">
+   <label class="edit-section">要編輯的部分
+    <select id="edit-section">
+     <option value="home">首頁與倒數</option><option value="flights">航班與集合</option>
+     <option value="days">每日行程</option><option value="hotels">住宿</option><option value="lists">旅行清單</option>
+    </select>
+   </label>
+   <div id="edit-fields"></div>
+  </div>
+  <footer class="edit-footer" style="margin:0">
+   <div class="edit-actions"><button class="save" type="submit">儲存變更</button><button class="download" id="edit-download" type="button">下載 HTML</button><button id="edit-cancel" type="button">取消</button></div>
+  </footer>
+ </form>
+</dialog>
+<p class="wrap" id="edit-status" role="status" hidden></p>
+<script type="application/json" id="trip-data">null</script>
+<script>
+'use strict';
+
+const exportTemplate = document.documentElement.outerHTML;
+
+const originalHotels = [
+  {dates:'10/30（五）', area:'京都', name:'京都二条 Urban Premium 飯店', english:'Urban Hotel Kyoto-Nijo Premium', phone:'075-813-1177', color:'blue'},
+  {dates:'10/31（六）', area:'久美濱', name:'Resorpia 久美濱度假村', english:'Resorpia Kumihama Resort', phone:'0772-83-1380', color:'green'},
+  {dates:'11/01（日）', area:'神戶', name:'神戶花果飯店', english:'Kobe Hotel Fruit Flower', phone:'078-954-1000', color:'yellow'},
+  {dates:'11/02（一）– 11/03（二）', area:'大阪', name:'捷絲旅大阪心齋橋館', english:'Just Sleep Osaka Shinsaibashi', phone:'06-6251-3666', color:'pink'},
+];
+
+const originalDays = [
+  {date:'10/30', week:'五', region:'宇治', title:'宇治抹茶與鳳凰堂', icon:'air', hotel:0,
+   meals:['機上餐食','逛街自理','和牛、龍蝦、海鮮拼盤與相撲鍋吃到飽，附梅酒、清酒及軟飲暢飲'],
+   events:[
+    {time:'04:00 前', name:'桃園機場集合', detail:'第二航站・長榮航空團體櫃檯前。'},
+    {time:'06:30 → 09:55', mode:'plane', name:'飛往大阪關西機場', detail:'長榮航空 BR 178，起降皆為當地時間。'},
+    {mode:'bus', name:'關西空港跨海大橋', detail:'從機場跨海前往大阪灣沿岸。'},
+    {name:'AEON MALL 永旺夢樂城', detail:'逛街與午餐自理。資料列有 92 折優惠券，部分商品不適用。'},
+    {mode:'walk', name:'宇治平等院', must:true, detail:'看看十圓硬幣上的鳳凰堂與阿字池倒影。'},
+    {mode:'walk', name:'宇治表參道', detail:'沿參道逛茶舖，找一份宇治抹茶甜點。'}
+   ]},
+  {date:'10/31', week:'六', region:'京都北部', title:'天橋立、伊根與美山', icon:'boat', hotel:1,
+   meals:['飯店內享用','天橋立蟹腳海鮮鍋御膳','飯店內會席料理'],
+   note:'傘松公園纜車若因天候停駛，可能改乘登山吊車或巴士，或改往天橋立 VIEW LAND。兩處皆無法前往時，每人退 ¥1,000。伊根遊船若停駛，每人退船資 ¥1,000。',
+   events:[
+    {mode:'cable', name:'天橋立傘松公園', must:true, detail:'搭纜車登高，看沙洲在海灣勾勒出「昇龍」風景。'},
+    {mode:'boat', name:'伊根舟屋遊船', must:true, detail:'乘船遊伊根灣，從水上看沿岸舟屋。'},
+    {mode:'walk', name:'美山茅草屋之里', detail:'漫步於群山圍繞的茅草屋聚落。'}
+   ]},
+  {date:'11/01', week:'日', region:'兵庫', title:'溫泉老街與天空之城', icon:'hill', hotel:2,
+   meals:['飯店內享用','但馬御膳料理','飯店內百匯自助餐'],
+   note:'竹田城跡如因天候等因素無法參觀，改往姬路城。',
+   events:[
+    {mode:'walk', name:'城崎溫泉', detail:'沿著懷舊溫泉街散步，欣賞老街與溪畔景色。'},
+    {mode:'walk', name:'出石城下町', detail:'看看江戶風情街屋，認識當地的出石蕎麥麵。'},
+    {name:'竹田城跡', must:true, detail:'探訪山頂古城遺址。雲海視天候而定。'}
+   ]},
+  {date:'11/02', week:'一', region:'神戶・大阪', title:'洋館、南京町與達摩', icon:'brand', hotel:3,
+   meals:['飯店內享用','發放代金 ¥2,000','逛街自理'],
+   events:[
+    {mode:'walk', name:'神戶北野異人館', detail:'沿北野坡道欣賞明治時代留下的西洋洋館。'},
+    {mode:'walk', name:'神戶南京町中華街', detail:'看牌樓與燈籠，也可以用午餐代金找喜歡的小吃。'},
+    {mode:'walk', name:'大阪勝尾寺', must:true, detail:'沿寺院散策找達摩，也可以留意套印明信片的體驗。'},
+    {name:'免稅店', detail:'選購伴手禮。'},
+    {mode:'walk', name:'心齋橋、道頓堀', detail:'自由夜訪商店街與河畔，晚餐自理。'}
+   ]},
+  {date:'11/03', week:'二', region:'大阪', title:'大阪自由活動日', icon:'bag', hotel:3,
+   meals:['飯店內享用','自理','自理'],
+   note:'以下為行前資料列出的自由活動或自費選項，可依喜好擇一或自行安排。',
+   events:[
+    {mode:'free', name:'心齋橋商店街與道頓堀', detail:'逛街、沿河散步，找大阪燒或章魚燒。'},
+    {mode:'free', name:'新世界與通天閣', detail:'逛復古商店街，也可自費登塔看大阪市景。'},
+    {mode:'free', name:'日本環球影城（USJ）', detail:'自費前往，可安排一整天遊園。'}
+   ]},
+  {date:'11/04', week:'三', region:'大阪 → 桃園', title:'從關西飛回台灣', icon:'air', hotel:null, stay:'返家',
+   meals:['飯店內享用','機上餐食','—'],
+   events:[
+    {mode:'bus', name:'飯店出發前往大阪關西機場', detail:'退房及集合時間依團體安排。'},
+    {time:'10:55 → 13:10', mode:'plane', name:'飛返桃園國際機場', detail:'長榮航空 BR 177，起降皆為當地時間。'}
+   ]}
+];
+
+const originalLists = [
+  {key:'prep', title:'出發前清單', color:'var(--sun)', tasks:[
+    ['passport','核對護照與電子機票的英文姓名'],
+    ['meeting','確認 10/30 04:00 前抵達桃園機場第二航站'],
+    ['transfer','安排凌晨的機場交通與備用鬧鐘'],
+    ['insurance','確認旅遊保險與緊急聯絡資料'],
+    ['documents','離線存好航班、住宿與集合資訊'],
+    ['internet','準備日圓、付款卡與日本上網方案'],
+    ['free-day','選好大阪自由日的行程，確認需要的門票'],
+    ['service','準備行前資料所列服務費（每人每天 NT$300）'],
+  ]},
+  {key:'pack', title:'行李清單', color:'var(--green)', tasks:[
+    ['docs','護照、電子機票、錢包與日圓'],
+    ['phone','手機、充電器、充電線與行動電源（隨身）'],
+    ['medicine','個人常備藥與每日用藥（隨身）'],
+    ['clothes','換洗衣物、襪子與薄外套'],
+    ['shoes','好走的鞋、雨傘或輕便雨衣'],
+    ['toiletries','盥洗用品與個人衛生用品'],
+    ['bag','折疊購物袋與行李吊牌'],
+    ['weigh','秤量托運與手提行李，確認件數和重量'],
+  ]}
+];
+
+const modes = {plane:'飛機',bus:'遊覽車',walk:'步行',cable:'纜車',boat:'遊船',free:'交通自理'};
+const page = document.documentElement;
+const selectsMotion = document.querySelector('#motion');
+const motionPreference = window.matchMedia('(prefers-reduced-motion: reduce)');
+const storageNote = document.querySelector('#storage-note');
+const storageCopy = document.querySelector('#storage-copy');
+
+const original = {
+  id:'kansai-trip-editor-2026',
+  home:{
+    title:'關西旅行繪本', eyebrow:'日本關西・秋日六日遊', subtitle:'從宇治茶鄉，走到大阪的達摩小徑。',
+    dateText:'2026.10.30（五）— 11.04（三）', departure:'2026-10-30T06:30', arrival:'2026-11-04T13:10',
+    departureZone:'+08:00', arrivalZone:'+08:00'
+  },
+  flightIntro:'長榮航空・起降皆為當地時間',
+  meeting:{time:'10/30（五）04:00 前集合', place:'桃園國際機場第二航站・長榮航空團體櫃檯前'},
+  flights:[
+    {label:'去程・10/30（五）', flight:'BR 178', fromTime:'06:30', fromCode:'TPE', fromName:'桃園國際機場', toTime:'09:55', toCode:'KIX', toName:'大阪關西機場', color:'blue'},
+    {label:'回程・11/04（三）', flight:'BR 177', fromTime:'10:55', fromCode:'KIX', fromName:'大阪關西機場', toTime:'13:10', toCode:'TPE', toName:'桃園國際機場', color:'pink'}
+  ],
+  hotelIntro:'四間飯店・共五晚',
+  hotelNote:'依說明會資料，如遇大阪市區滿房，可能改住其他地區同級飯店。',
+  luggageNote:'行前資料所列行李額度為每人來回各 1 件 23 公斤托運行李及 1 件 7 公斤以下手提行李。',
+  itineraryNote:'依行前資料排序，景點時間以當日安排為準。',
+  sourceNote:'行程依旅行社行前說明會資料整理。',
+  days:originalDays, hotels:originalHotels, lists:originalLists
+};
+const baseTrip = JSON.parse(document.querySelector('#trip-data').textContent) || original;
+const prefix = baseTrip.id + ':';
+const sessionSettings = new Map();
+
+function storageUnavailable() {
+  storageNote.hidden = false;
+  storageCopy.textContent = '勾選進度可在本次開啟網頁期間使用。';
+}
+
+function readSetting(key) {
+  try {
+    return sessionSettings.has(key) ? sessionSettings.get(key) : localStorage.getItem(prefix + key);
+  } catch {
+    storageUnavailable();
+    return null;
+  }
+}
+
+function storeSetting(key, value) {
+  sessionSettings.set(key, value);
+  try {
+    localStorage.setItem(prefix + key, value);
+    return true;
+  } catch {
+    storageUnavailable();
+    return false;
+  }
+}
+
+let trip = baseTrip;
+try {
+  const stored = JSON.parse(readSetting('trip'));
+  if (stored && stored.id === baseTrip.id && Array.isArray(stored.days)) trip = stored;
+} catch {
+  // Keep the embedded content if browser data is damaged.
+}
+
+const escapeHTML = value => String(value ?? '').replace(/[&<>"']/g, char =>
+  ({'&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;'})[char]);
+const tones = {blue:'水色', pink:'珊瑚粉', yellow:'山吹黃', green:'若竹綠'};
+const dayIcons = {air:'飛機', boat:'遊船', hill:'山景', brand:'達摩', bag:'行李', cal:'日曆'};
+const safeDayIcon = name => Object.hasOwn(dayIcons, name) ? name : 'cal';
+const safeTone = name => Object.hasOwn(tones, name) ? name : 'blue';
+
+let reducedManually = readSetting('motion') === 'reduce';
+
+function updateMotion() {
+  const reduced = reducedManually || motionPreference.matches;
+  page.dataset.motion = reduced ? 'reduce' : 'normal';
+  selectsMotion.setAttribute('aria-pressed', String(reduced));
+  selectsMotion.textContent = motionPreference.matches ? '系統已減少動態' : reduced ? '減少動態 ✓' : '減少動態';
+  selectsMotion.disabled = motionPreference.matches;
+}
+
+selectsMotion.addEventListener('click', () => {
+  reducedManually = !reducedManually;
+  storeSetting('motion', reducedManually ? 'reduce' : 'normal');
+  updateMotion();
+});
+motionPreference.addEventListener('change', updateMotion);
+updateMotion();
+
+const countdown = document.querySelector('#countdown');
+
+function updateCountdown(now = Date.now()) {
+  const departure = Date.parse(trip.home.departure + trip.home.departureZone);
+  const arrivalHome = Date.parse(trip.home.arrival + trip.home.arrivalZone);
+  if (!Number.isFinite(departure)) {
+    countdown.textContent = '尚未設定';
+    return;
+  }
+  if (now >= departure) {
+    countdown.textContent = Number.isFinite(arrivalHome) ? (now >= arrivalHome ? '旅程已結束' : '旅程進行中') : '已出發';
+    return;
+  }
+  const totalMinutes = Math.ceil((departure - now) / 60000);
+  const daysLeft = Math.floor(totalMinutes / 1440);
+  const hoursLeft = Math.floor((totalMinutes % 1440) / 60);
+  countdown.textContent = daysLeft
+    ? `${daysLeft} 天 ${hoursLeft} 小時`
+    : `${hoursLeft} 小時 ${totalMinutes % 60} 分`;
+}
+setInterval(updateCountdown, 15000);
+
+const tablist = document.querySelector('.tablist');
+const panelContainer = document.querySelector('#day-panels');
+const lodging = document.querySelector('#lodging-grid');
+const checkGrid = document.querySelector('#check-grid');
+
+function icon(name) {
+  return `<svg class="icon" aria-hidden="true"><use href="#i-${name}"/></svg>`;
+}
+
+function phoneLink(hotel) {
+  if (!hotel.phone) return '';
+  const clean = hotel.phone.replace(/[^+0-9]/g, '');
+  const number = clean.startsWith('0') ? '+81' + clean.slice(1) : clean;
+  return number ? `<a href="tel:${number}">${escapeHTML(hotel.phone)}</a>` : escapeHTML(hotel.phone);
+}
+
+function eventMarkup(event) {
+  const mode = Object.hasOwn(modes, event.mode) ? event.mode : '';
+  return `<li class="event">
+    <div>${event.time ? `<span class="tag time">${escapeHTML(event.time)}</span>` : ''}
+    ${mode ? `<span class="tag ${mode}">${modes[mode]}</span>` : ''}
+    <h4>${escapeHTML(event.name || '未命名行程')}</h4>${event.must ? '<span class="tag must">必去</span>' : ''}</div>
+    <p>${escapeHTML(event.detail)}</p>
+  </li>`;
+}
+
+let tabs = [];
+let panels = [];
+let selectedDay = 0;
+
+function renderDays() {
+  const {days, hotels} = trip;
+  selectedDay = Math.min(selectedDay, Math.max(0, days.length - 1));
+  tablist.innerHTML = days.map((day, i) => `<button type="button" class="day-tab" role="tab" id="day-tab-${i}"
+    aria-controls="day-panel-${i}" aria-selected="${i === selectedDay}" tabindex="${i === selectedDay ? 0 : -1}">
+    <b>${escapeHTML(day.date)}${day.week ? `（${escapeHTML(day.week)}）` : ''}</b><span>${escapeHTML(day.region)}</span>
+  </button>`).join('');
+
+  panelContainer.innerHTML = days.map((day, i) => {
+    const hotel = hotels[day.hotel];
+    const events = hotel ? [...day.events, {name:'入住飯店', detail:hotel.name}] : day.events;
+    return `<article class="day-panel frame" role="tabpanel" id="day-panel-${i}" aria-labelledby="day-tab-${i}" tabindex="0" ${i === selectedDay ? '' : 'hidden'}>
+      <div class="day-banner"><div><p>第 ${i + 1} 天・${escapeHTML(day.date)}${day.week ? `（${escapeHTML(day.week)}）` : ''}</p><h3>${escapeHTML(day.title || '每日行程')}</h3></div>${icon(safeDayIcon(day.icon))}</div>
+      <div class="day-content">
+        ${events.length ? `<ol class="timeline">${events.map(eventMarkup).join('')}</ol>` : '<p>這天還沒有安排行程。</p>'}
+        <aside class="daily-side" aria-label="當日餐食與住宿">
+          <p><b>早餐</b>　${escapeHTML(day.meals[0] || '—')}</p><p><b>午餐</b>　${escapeHTML(day.meals[1] || '—')}</p><p><b>晚餐</b>　${escapeHTML(day.meals[2] || '—')}</p>
+          <hr><p><b>住宿</b>　${escapeHTML(hotel ? hotel.name : day.stay || '—')}</p>
+          ${hotel?.phone ? `<p>${phoneLink(hotel)}</p>` : ''}
+          ${day.note ? `<p class="note">${escapeHTML(day.note)}</p>` : ''}
+        </aside>
+      </div>
+    </article>`;
+  }).join('') || '<p>目前沒有每日行程，可在編輯模式新增日期。</p>';
+
+  tabs = Array.from(tablist.querySelectorAll('button'));
+  panels = Array.from(panelContainer.querySelectorAll('[role=tabpanel]'));
+  tabs.forEach((tab, index) => tab.addEventListener('click', () => selectDay(index)));
+}
+
+function selectDay(index, focus = false) {
+  if (index !== selectedDay) {
+    tabs[selectedDay].setAttribute('aria-selected', 'false');
+    tabs[selectedDay].tabIndex = -1;
+    panels[selectedDay].hidden = true;
+    panels[selectedDay].classList.remove('pop');
+    selectedDay = index;
+    tabs[index].setAttribute('aria-selected', 'true');
+    tabs[index].tabIndex = 0;
+    panels[index].hidden = false;
+    panels[index].classList.add('pop');
+  }
+  if (focus) tabs[index].focus();
+}
+
+tablist.addEventListener('keydown', (event) => {
+  const destinations = {
+    ArrowRight:(selectedDay + 1) % tabs.length,
+    ArrowLeft:(selectedDay - 1 + tabs.length) % tabs.length,
+    Home:0,
+    End:tabs.length - 1
+  };
+  if (!tabs.length || !Object.hasOwn(destinations, event.key)) return;
+  event.preventDefault();
+  selectDay(destinations[event.key], true);
+});
+
+const heroArt = document.querySelector('.hero-art');
+const heroPhoto = document.querySelector('.hero-photo');
+const isCoverImage = value => typeof value === 'string' && /^data:image\/(jpeg|png|webp);base64,/.test(value);
+
+function renderCover(home) {
+  const usePhoto = home.coverMode === 'photo' && isCoverImage(home.coverImage);
+  heroArt.toggleAttribute('hidden', usePhoto);
+  heroPhoto.hidden = !usePhoto;
+  if (usePhoto) {
+    heroPhoto.src = home.coverImage;
+    heroPhoto.alt = home.coverAlt || '自訂旅程封面';
+  } else {
+    heroPhoto.removeAttribute('src');
+    heroPhoto.alt = '';
+  }
+}
+
+const airPath = document.querySelector('.airpath').outerHTML;
+function renderTrip() {
+  const text = (selector, value) => {
+    const element = document.querySelector(selector);
+    element.textContent = value;
+    element.hidden = !value;
+  };
+  const {home, meeting} = trip;
+  renderCover(home);
+  document.title = home.title || '旅行繪本';
+  text('.brand-text', home.title || '旅行繪本');
+  text('#title', home.title || '旅行繪本');
+  text('.eyebrow', home.eyebrow);
+  text('.subtitle', home.subtitle);
+  text('.date-text', home.dateText);
+  text('#flight-intro', trip.flightIntro);
+  text('#hotel-intro', trip.hotelIntro);
+  text('#hotel-note', trip.hotelNote);
+  text('#luggage-note', trip.luggageNote);
+  text('#itinerary .section-head p', trip.itineraryNote);
+  text('body > footer p', trip.sourceNote);
+  updateCountdown();
+
+  document.querySelector('.flight-grid').innerHTML = trip.flights.map(flight => `<article class="ticket frame">
+    <div class="ticket-head ${safeTone(flight.color)}"><span>${escapeHTML(flight.label)}</span><span>${escapeHTML(flight.flight)}</span></div>
+    <div class="ticket-body">
+      <div><strong>${escapeHTML(flight.fromTime)}</strong><b>${escapeHTML(flight.fromCode)}</b><small>${escapeHTML(flight.fromName)}</small></div>
+      ${airPath}
+      <div><strong>${escapeHTML(flight.toTime)}</strong><b>${escapeHTML(flight.toCode)}</b><small>${escapeHTML(flight.toName)}</small></div>
+    </div>
+  </article>`).join('');
+  const meet = document.querySelector('.meet');
+  meet.hidden = !meeting.time && !meeting.place;
+  meet.innerHTML = `${icon('clock')}<span><b>${escapeHTML(meeting.time)}</b>${meeting.time && meeting.place ? '　' : ''}${escapeHTML(meeting.place)}</span>`;
+
+  renderDays();
+  lodging.innerHTML = trip.hotels.map(hotel => `<article class="hotel frame">
+    <span class="tag ${safeTone(hotel.color)}">${escapeHTML(hotel.area)}</span>
+    <p>${escapeHTML(hotel.dates)}</p><h3>${escapeHTML(hotel.name)}</h3><p class="english" lang="en">${escapeHTML(hotel.english)}</p>${phoneLink(hotel)}
+  </article>`).join('') || '<p>目前沒有住宿資料。</p>';
+  renderLists();
+}
+
+function renderLists() {
+  checkGrid.replaceChildren();
+  for (const list of trip.lists) {
+    const card = document.createElement('article');
+    card.className = 'check frame';
+    card.style.setProperty('--fill', list.color);
+    card.innerHTML = `<div class="check-head"><h3>${escapeHTML(list.title)}</h3><output aria-live="polite"></output></div>
+      <progress aria-label="${escapeHTML(list.title)}完成進度" max="${list.tasks.length || 1}" value="0"></progress>
+      ${list.tasks.map(([key, label]) => `<label class="task"><input type="checkbox" name="${list.key}-${key}"><span>${escapeHTML(label)}</span></label>`).join('')}`;
+    checkGrid.append(card);
+    const checks = Array.from(card.querySelectorAll('input'));
+    const output = card.querySelector('output');
+    const progress = card.querySelector('progress');
+  
+    function updateProgress() {
+      const done = checks.filter(input => input.checked).length;
+      output.value = `${done} / ${checks.length} 完成`;
+      progress.value = done;
+    }
+  
+    for (const input of checks) {
+      input.checked = readSetting(input.name) === '1';
+      input.addEventListener('change', () => {
+        storeSetting(input.name, input.checked ? '1' : '0');
+        updateProgress();
+      });
+    }
+    updateProgress();
+  }
+}
+
+const editor = document.querySelector('#editor');
+const editForm = document.querySelector('#edit-form');
+const sectionPicker = document.querySelector('#edit-section');
+const fields = document.querySelector('#edit-fields');
+const feedback = document.querySelector('#edit-status');
+const openEditor = document.querySelector('#edit-open');
+const openedCards = new Set();
+let draft;
+let processingCover = false;
+const saveEdit = editForm.querySelector('[type=submit]');
+const downloadEdit = document.querySelector('#edit-download');
+
+function setCoverBusy(busy) {
+  processingCover = busy;
+  saveEdit.disabled = busy;
+  downloadEdit.disabled = busy;
+}
+
+function field(group, key, label, options = {}) {
+  const wrapper = document.createElement('label');
+  wrapper.className = 'edit-field' + (options.wide ? ' wide' : '');
+  if (options.type === 'checkbox') wrapper.classList.add('toggle');
+  const caption = document.createElement('span');
+  caption.textContent = label;
+  let input;
+  if (options.choices) {
+    input = document.createElement('select');
+    for (const [value, text] of options.choices) input.add(new Option(text, value));
+  } else if (options.type === 'textarea') {
+    input = document.createElement('textarea');
+  } else {
+    input = document.createElement('input');
+    input.type = options.type || 'text';
+  }
+  if (options.placeholder) input.placeholder = options.placeholder;
+  if (input.type === 'checkbox') {
+    input.checked = Boolean(group[key]);
+    wrapper.append(input, caption);
+  } else {
+    input.value = group[key] ?? '';
+    wrapper.append(caption, input);
+  }
+  input.addEventListener('input', () => {
+    group[key] = input.type === 'checkbox' ? input.checked : options.parse ? options.parse(input.value) : input.value;
+  });
+  return wrapper;
+}
+
+function grid(parent, group, definitions) {
+  const container = document.createElement('div');
+  container.className = 'edit-grid';
+  for (const [key, label, options] of definitions) container.append(field(group, key, label, options));
+  parent.append(container);
+}
+
+function action(label, handler, style = '') {
+  const button = document.createElement('button');
+  button.type = 'button';
+  button.textContent = label;
+  button.className = style;
+  button.addEventListener('click', handler);
+  return button;
+}
+
+function card(parent, key, title, initiallyOpen = false) {
+  const block = document.createElement('details');
+  block.className = 'edit-card';
+  block.dataset.card = key;
+  block.open = openedCards.has(key) || initiallyOpen;
+  const summary = document.createElement('summary');
+  summary.textContent = title;
+  block.append(summary);
+  parent.append(block);
+  return block;
+}
+
+function refreshEditor(focusKey) {
+  for (const details of fields.querySelectorAll('details[data-card]')) {
+    if (details.open) openedCards.add(details.dataset.card);
+    else openedCards.delete(details.dataset.card);
+  }
+  if (focusKey) openedCards.add(focusKey);
+  drawEditor();
+  if (focusKey) {
+    const target = [...fields.querySelectorAll('[data-card]')].find(item => item.dataset.card === focusKey);
+    target?.querySelector('summary')?.focus();
+  }
+}
+
+function rowActions(parent, array, index, title, keyFor, onMove, onDelete) {
+  const row = document.createElement('div');
+  row.className = 'row-actions';
+  const move = target => {
+    [array[target], array[index]] = [array[index], array[target]];
+    onMove?.(index, target);
+    refreshEditor(keyFor(target));
+  };
+  const up = action('往前', () => move(index - 1));
+  const down = action('往後', () => move(index + 1));
+  up.disabled = index === 0;
+  down.disabled = index === array.length - 1;
+  row.append(up, down, action('刪除' + title, () => {
+    array.splice(index, 1);
+    onDelete?.(index);
+    refreshEditor(array.length ? keyFor(Math.min(index, array.length - 1)) : null);
+  }));
+  parent.append(row);
+}
+
+const wide = {wide:true};
+const multiline = {wide:true,type:'textarea'};
+const palette = {choices:Object.entries(tones)};
+const zones = [
+  ['+08:00','UTC+08:00 台灣'],['+09:00','UTC+09:00 日本、韓國'],
+  ...Array.from({length: 27}, (_, i) => i - 12).filter(n => n !== 8 && n !== 9).map(n => {
+    const offset = (n < 0 ? '-' : '+') + String(Math.abs(n)).padStart(2, '0') + ':00';
+    return [offset, 'UTC' + offset];
+  }),
+  ['+05:30','UTC+05:30'],['+05:45','UTC+05:45'],['+09:30','UTC+09:30'],['+10:30','UTC+10:30']
+];
+
+async function prepareCover(file) {
+  if (!['image/jpeg','image/png','image/webp'].includes(file.type)) {
+    throw new Error('請選擇 JPG、PNG 或 WebP 圖片。');
+  }
+  const url = URL.createObjectURL(file);
+  try {
+    const photo = new Image();
+    photo.src = url;
+    try {
+      await photo.decode();
+    } catch {
+      throw new Error('圖片無法讀取，請換一張圖片再試。');
+    }
+    const scale = Math.min(1, 1440 / Math.max(photo.naturalWidth, photo.naturalHeight));
+    const canvas = document.createElement('canvas');
+    canvas.width = Math.max(1, Math.round(photo.naturalWidth * scale));
+    canvas.height = Math.max(1, Math.round(photo.naturalHeight * scale));
+    const context = canvas.getContext('2d');
+    context.drawImage(photo, 0, 0, canvas.width, canvas.height);
+
+    // Keep the embedded image small enough for typical browser storage.
+    const maxLength = 1200000;
+    let data = canvas.toDataURL('image/webp', .86);
+    if (data.length > maxLength) data = canvas.toDataURL('image/webp', .65);
+    if (data.length > maxLength) {
+      context.globalCompositeOperation = 'destination-over';
+      context.fillStyle = '#FFFCF6';
+      context.fillRect(0, 0, canvas.width, canvas.height);
+      data = canvas.toDataURL('image/jpeg', .72);
+    }
+    if (!isCoverImage(data) || data.length > maxLength) {
+      throw new Error('這張圖片壓縮後仍太大，請換一張較小的圖片。');
+    }
+    return data;
+  } finally {
+    URL.revokeObjectURL(url);
+  }
+}
+
+function editCover(home) {
+  const panel = document.createElement('fieldset');
+  panel.className = 'cover-editor';
+  panel.innerHTML = `<legend>首頁插圖</legend>
+    <label class="cover-choice"><input type="radio" name="cover-mode" value="svg">使用原本的 SVG 插圖</label>
+    <label class="cover-choice"><input type="radio" name="cover-mode" value="photo">上傳自己的圖片</label>
+    <div class="cover-upload" hidden>
+      <label class="edit-field">選擇圖片檔<input type="file" id="cover-file" accept="image/jpeg,image/png,image/webp"></label>
+      <p>支援 JPG、PNG、WebP。圖片較大時會縮小尺寸，原始檔案不受影響。</p>
+      <img class="cover-preview" alt="自訂封面預覽" hidden>
+      <p id="cover-message" role="status"></p>
+    </div>`;
+  const [svg, photo] = panel.querySelectorAll('[name=cover-mode]');
+  const upload = panel.querySelector('.cover-upload');
+  const input = panel.querySelector('#cover-file');
+  const preview = panel.querySelector('.cover-preview');
+  const message = panel.querySelector('#cover-message');
+  const description = field(home, 'coverAlt', '圖片描述（選填）');
+  const remove = action('移除自訂圖片', () => {
+    delete home.coverImage;
+    delete home.coverAlt;
+    home.coverMode = 'svg';
+    description.querySelector('input').value = '';
+    message.textContent = '';
+    update();
+    svg.focus();
+  });
+  upload.append(description, remove);
+  fields.append(panel);
+
+  function update() {
+    const hasPhoto = isCoverImage(home.coverImage);
+    photo.checked = home.coverMode === 'photo';
+    svg.checked = !photo.checked;
+    upload.hidden = !photo.checked;
+    preview.hidden = !hasPhoto;
+    if (hasPhoto) preview.src = home.coverImage;
+    else preview.removeAttribute('src');
+    description.hidden = !hasPhoto;
+    remove.hidden = !hasPhoto;
+    remove.disabled = processingCover;
+    input.disabled = processingCover;
+  }
+
+  panel.addEventListener('change', event => {
+    if (event.target.name !== 'cover-mode') return;
+    home.coverMode = event.target.value;
+    message.textContent = '';
+    update();
+  });
+
+  input.addEventListener('change', async () => {
+    const file = input.files[0];
+    if (!file || processingCover) return;
+    const activeDraft = draft;
+    setCoverBusy(true);
+    update();
+    sectionPicker.disabled = true;
+    svg.disabled = true;
+    photo.disabled = true;
+    message.textContent = '圖片處理中…';
+    try {
+      const data = await prepareCover(file);
+      if (draft !== activeDraft || !editor.open) return;
+      home.coverImage = data;
+      message.textContent = '封面已預覽。儲存變更後會套用到首頁。';
+    } catch (error) {
+      message.textContent = error.message || '圖片無法處理。';
+    } finally {
+      if (draft === activeDraft) {
+        setCoverBusy(false);
+        sectionPicker.disabled = false;
+        svg.disabled = false;
+        photo.disabled = false;
+        input.value = '';
+        update();
+      }
+    }
+  });
+
+  update();
+}
+
+function editHome() {
+  editCover(draft.home);
+  grid(fields, draft.home, [
+    ['title','網站標題',wide],['eyebrow','標題上方的小標',wide],['subtitle','首頁短句',wide],
+    ['dateText','首頁顯示的日期文字',wide],['departure','倒數的出發時間',{type:'datetime-local'}],
+    ['departureZone','出發時間的時區',{choices:zones}],['arrival','旅程結束時間',{type:'datetime-local'}],
+    ['arrivalZone','結束時間的時區',{choices:zones}]
+  ]);
+  grid(fields, draft, [['sourceNote','頁尾文字',wide]]);
+}
+
+function editFlights() {
+  grid(fields, draft, [['flightIntro','航班區說明',wide]]);
+  grid(fields, draft.meeting, [['time','集合日期與時間',wide],['place','集合地點',wide]]);
+  draft.flights.forEach((flight, i) => {
+    const keyFor = index => 'flight-' + index;
+    const block = card(fields, keyFor(i), flight.label || '航班 ' + (i + 1), i === 0 && !openedCards.size);
+    grid(block, flight, [
+      ['label','卡片標題'],['flight','班機號碼'],['fromTime','起飛時間'],['toTime','抵達時間'],
+      ['fromCode','出發機場代碼'],['toCode','抵達機場代碼'],['fromName','出發機場名稱'],['toName','抵達機場名稱'],['color','卡片顏色',palette]
+    ]);
+    rowActions(block, draft.flights, i, '航班', keyFor);
+  });
+  fields.append(action('＋ 新增航班', () => {
+    draft.flights.push({label:'新航班',flight:'',fromTime:'',fromCode:'',fromName:'',toTime:'',toCode:'',toName:'',color:'blue'});
+    refreshEditor('flight-' + (draft.flights.length - 1));
+  }, 'add'));
+}
+
+function editDays() {
+  grid(fields, draft, [['itineraryNote','每日行程區說明',wide]]);
+  draft.days.forEach((day, i) => {
+    const keyFor = index => 'day-' + index;
+    const block = card(fields, keyFor(i), [day.date, day.title].filter(Boolean).join('　') || '第 ' + (i + 1) + ' 天', i === selectedDay && !openedCards.size);
+    const hotelChoices = [['','不指定飯店'], ...draft.hotels.map((hotel, index) => [String(index), hotel.name || '住宿 ' + (index + 1)])];
+    grid(block, day, [
+      ['date','日期文字（如 10/30）'],['week','星期（如 五）'],['region','地區'],['icon','行程圖示',{choices:Object.entries(dayIcons)}],
+      ['title','當日標題',wide],['hotel','連結住宿',{choices:hotelChoices,parse:value => value === '' ? null : Number(value)}],
+      ['stay','未連結時顯示的住宿'],['note','其他備註',multiline]
+    ]);
+    grid(block, day.meals, [[0,'早餐'],[1,'午餐'],[2,'晚餐',wide]]);
+    day.events.forEach((event, n) => {
+      const eventKey = index => keyFor(i) + '-event-' + index;
+      const item = card(block, eventKey(n), (n + 1) + '. ' + (event.name || '新行程'));
+      grid(item, event, [
+        ['name','景點或活動名稱',wide],['time','時間（可留空）'],
+        ['mode','交通標籤',{choices:[['','無'], ...Object.entries(modes)]}],
+        ['detail','說明',multiline],['must','標示為必去',{type:'checkbox'}]
+      ]);
+      rowActions(item, day.events, n, '行程', eventKey);
+    });
+    block.append(action('＋ 新增景點或活動', () => {
+      day.events.push({name:'',time:'',mode:'',detail:'',must:false});
+      refreshEditor(keyFor(i) + '-event-' + (day.events.length - 1));
+    }, 'add'));
+    rowActions(block, draft.days, i, '日期', keyFor);
+  });
+  fields.append(action('＋ 新增日期', () => {
+    draft.days.push({date:'',week:'',region:'',title:'新行程日',icon:'cal',hotel:null,stay:'',note:'',meals:['','',''],events:[]});
+    refreshEditor('day-' + (draft.days.length - 1));
+  }, 'add'));
+}
+
+function editHotels() {
+  grid(fields, draft, [['hotelIntro','住宿區小標',wide],['hotelNote','住宿備註',multiline]]);
+  draft.hotels.forEach((hotel, i) => {
+    const keyFor = index => 'hotel-' + index;
+    const block = card(fields, keyFor(i), hotel.name || '住宿 ' + (i + 1), i === 0 && !openedCards.size);
+    grid(block, hotel, [
+      ['dates','入住日期文字'],['area','地區'],['name','飯店名稱',wide],
+      ['english','英文名稱',wide],['phone','電話（國際號碼可用 + 開頭）'],['color','地區標籤顏色',palette]
+    ]);
+    rowActions(block, draft.hotels, i, '住宿', keyFor, (from, to) => {
+      for (const day of draft.days) {
+        if (day.hotel === from) day.hotel = to;
+        else if (day.hotel === to) day.hotel = from;
+      }
+    }, removed => {
+      for (const day of draft.days) {
+        if (day.hotel === removed) day.hotel = null;
+        else if (day.hotel !== null && day.hotel > removed) day.hotel -= 1;
+      }
+    });
+  });
+  fields.append(action('＋ 新增住宿', () => {
+    draft.hotels.push({dates:'',area:'',name:'',english:'',phone:'',color:'green'});
+    refreshEditor('hotel-' + (draft.hotels.length - 1));
+  }, 'add'));
+}
+
+function uniqueId() {
+  return globalThis.crypto?.randomUUID?.() || Date.now().toString(36) + '-' + Math.random().toString(36).slice(2);
+}
+
+function editLists() {
+  grid(fields, draft, [['luggageNote','行李備註或額度',multiline]]);
+  draft.lists.forEach((list, i) => {
+    const listKey = 'list-' + i;
+    const block = card(fields, listKey, list.title || '旅行清單', !openedCards.size);
+    grid(block, list, [['title','清單名稱',wide]]);
+    list.tasks.forEach((task, n) => {
+      const keyFor = index => listKey + '-task-' + index;
+      const item = card(block, keyFor(n), (n + 1) + '. ' + (task[1] || '新項目'));
+      grid(item, task, [[1,'清單項目',wide]]);
+      rowActions(item, list.tasks, n, '項目', keyFor);
+    });
+    block.append(action('＋ 新增項目', () => {
+      list.tasks.push([uniqueId(), '']);
+      refreshEditor(listKey + '-task-' + (list.tasks.length - 1));
+    }, 'add'));
+  });
+}
+
+const editorSections = {home:editHome, flights:editFlights, days:editDays, hotels:editHotels, lists:editLists};
+function drawEditor() {
+  fields.replaceChildren();
+  editorSections[sectionPicker.value]();
+}
+
+openEditor.addEventListener('click', () => {
+  draft = structuredClone(trip);
+  setCoverBusy(false);
+  sectionPicker.disabled = false;
+  openedCards.clear();
+  drawEditor();
+  editor.showModal();
+});
+sectionPicker.addEventListener('change', () => {
+  openedCards.clear();
+  drawEditor();
+  sectionPicker.closest('.editor-body').scrollTop = 0;
+});
+document.querySelector('#edit-cancel').addEventListener('click', () => editor.close());
+
+function coverReady() {
+  if (processingCover) return false;
+  if (draft.home.coverMode !== 'photo' || isCoverImage(draft.home.coverImage)) return true;
+
+  sectionPicker.value = 'home';
+  drawEditor();
+  document.querySelector('#cover-message').textContent = '請先選擇一張圖片，或切回原本的 SVG 插圖。';
+  document.querySelector('#cover-file').focus();
+  return false;
+}
+
+function keepDraft() {
+  trip = draft;
+  const saved = storeSetting('trip', JSON.stringify(trip));
+  feedback.hidden = false;
+  feedback.textContent = saved ? '行程已儲存。' : '修改已套用。可下載 HTML 保留這次修改。';
+  openEditor.title = feedback.textContent;
+  renderTrip();
+}
+
+editForm.addEventListener('submit', event => {
+  event.preventDefault();
+  if (!coverReady()) return;
+  keepDraft();
+  editor.close();
+});
+
+downloadEdit.addEventListener('click', () => {
+  if (!coverReady() || !editForm.reportValidity()) return;
+  keepDraft();
+  const exported = {...trip, id:'kansai-trip-' + uniqueId()};
+  const payload = JSON.stringify(exported).replaceAll('<', '\\u003c');
+  const html = '<!doctype html>\n' + exportTemplate.replace(
+     /(<script type="application\/json" id="trip-data">)[\s\S]*?(?=<\/script>)/,
+    (_, openingTag) => openingTag + payload
+  );
+  const url = URL.createObjectURL(new Blob([html], {type:'text/html;charset=utf-8'}));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = 'kansai-trip-custom.html';
+  link.click();
+  setTimeout(() => URL.revokeObjectURL(url), 10000);
+  editor.close();
+});
+
+renderTrip();
+</script>
+</body>
+</html>
